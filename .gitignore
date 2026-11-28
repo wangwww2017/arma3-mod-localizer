@@ -10,6 +10,7 @@ release/
 demo_mod/
 docs/
 dist/
+.workbuddy/
 
 # 翻译写回时生成的备份、临时探针脚本
 *.bak
