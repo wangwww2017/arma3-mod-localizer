@@ -8,7 +8,7 @@
 - 自带 PBO 读写，解包、重打包、创意工坊扫描都不需要外部工具
 - 适配 **Windows**（界面用 Tkinter），Python 3.9+
 
-![界面截图](docs/screenshot.png)
+![界面截图](screenshot.png)
 
 > 上图为 `demo_mod` 演示模组的实际界面（40 条词条，其中 3 条已有中文被自动跳过）。
 
