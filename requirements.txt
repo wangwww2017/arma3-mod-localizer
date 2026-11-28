@@ -1,0 +1,5 @@
+# 本项目零第三方依赖：全部用 Python 标准库实现
+#   tkinter（界面）、xml.etree（stringtable）、struct/hashlib（PBO）、
+#   urllib（大模型接口）、zlib（LZSS 对照）
+# 所以这个文件故意为空，执行 pip install -r requirements.txt 是个空操作。
+# 唯一要求：Python 3.9+，且解释器带 tkinter（官方安装版默认带）。

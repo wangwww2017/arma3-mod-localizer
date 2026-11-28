@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project name="A3CN Demo">
+    <Package name="A3CN Demo">
+        <Key ID="STR_A3CN_RELOAD">
+            <Original>Reload</Original>
+            <English>Reload</English>
+            <Chinese>装填</Chinese>
+        </Key>
+        <Key ID="STR_A3CN_SWITCH">
+            <Original>Switch weapon</Original>
+            <English>Switch weapon</English>
+            <Chinese>切换武器</Chinese>
+        </Key>
+        <Key ID="STR_A3CN_AMMO">
+            <Original>Ammo: %1 / %2</Original>
+            <English>Ammo: %1 / %2</English>
+        </Key>
+        <Key ID="STR_A3CN_HP">
+            <Original>Health: %1</Original>
+            <English>Health: %1</English>
+        </Key>
+        <Key ID="STR_A3CN_ENEMY_APC">
+            <Original>Enemy APC spotted, range %1 meters</Original>
+            <English>Enemy APC spotted, range %1 meters</English>
+        </Key>
+        <Key ID="STR_A3CN_ENEMY_INF">
+            <Original>Infantry squad, 6 pax, moving north</Original>
+            <English>Infantry squad, 6 pax, moving north</English>
+        </Key>
+        <Key ID="STR_A3CN_VEH_DMG">
+            <Original>Your vehicle is critically damaged</Original>
+            <English>Your vehicle is critically damaged</English>
+        </Key>
+        <Key ID="STR_A3CN_MAP_HINT">
+            <Original>Press [F3] to open the tactical map&lt;br/&gt;Hold [Left Shift] to sprint</Original>
+            <English>Press [F3] to open the tactical map&lt;br/&gt;Hold [Left Shift] to sprint</English>
+        </Key>
+        <Key ID="STR_A3CN_M4">
+            <Original>M4A1 carbine, 5.56 mm</Original>
+            <English>M4A1 carbine, 5.56 mm</English>
+        </Key>
+        <Key ID="STR_A3CN_AK">
+            <Original>AK-74M rifle, 5.45 mm</Original>
+            <English>AK-74M rifle, 5.45 mm</English>
+        </Key>
+        <Key ID="STR_A3CN_MEDKIT">
+            <Original>Medkit</Original>
+            <English>Medkit</English>
+            <Chinese>急救包</Chinese>
+        </Key>
+        <Key ID="STR_A3CN_TOURNIQUET">
+            <Original>Tourniquet</Original>
+            <English>Tourniquet</English>
+        </Key>
+        <Key ID="STR_A3CN_MORPHINE">
+            <Original>Morphine auto-injector</Original>
+            <English>Morphine auto-injector</English>
+        </Key>
+        <Key ID="STR_A3CN_NVG">
+            <Original>Night vision goggles</Original>
+            <English>Night vision goggles</English>
+        </Key>
+        <Key ID="STR_A3CN_RADIO">
+            <Original>Set radio frequency to %1</Original>
+            <English>Set radio frequency to %1</English>
+        </Key>
+        <Key ID="STR_A3CN_FOB">
+            <Original>Establish a forward operating base</Original>
+            <English>Establish a forward operating base</English>
+        </Key>
+        <Key ID="STR_A3CN_CAS">
+            <Original>Request close air support on grid %1</Original>
+            <English>Request close air support on grid %1</English>
+        </Key>
+        <Key ID="STR_A3CN_HVT">
+            <Original>High value target confirmed</Original>
+            <English>High value target confirmed</English>
+        </Key>
+        <Key ID="STR_A3CN_EXTRACT">
+            <Original>Extraction point marked on your map</Original>
+            <English>Extraction point marked on your map</English>
+        </Key>
+        <Key ID="STR_A3CN_OVERHEAT">
+            <Original>Weapon overheated, let it cool down</Original>
+            <English>Weapon overheated, let it cool down</English>
+        </Key>
+        <Key ID="STR_A3CN_JAM">
+            <Original>Weapon jammed, clear the malfunction</Original>
+            <English>Weapon jammed, clear the malfunction</English>
+        </Key>
+        <Key ID="STR_A3CN_STANCE">
+            <Original>Change stance</Original>
+            <English>Change stance</English>
+        </Key>
+        <Key ID="STR_A3CN_INVENTORY">
+            <Original>Open inventory</Original>
+            <English>Open inventory</English>
+        </Key>
+        <Key ID="STR_A3CN_SQUAD">
+            <Original>Squad management</Original>
+            <English>Squad management</English>
+        </Key>
+        <Key ID="STR_A3CN_ORDER_ATTACK">
+            <Original>Order: engage that target</Original>
+            <English>Order: engage that target</English>
+        </Key>
+        <Key ID="STR_A3CN_ORDER_HOLD">
+            <Original>Order: hold position</Original>
+            <English>Order: hold position</English>
+        </Key>
+        <Key ID="STR_A3CN_ORDER_REGROUP">
+            <Original>Order: regroup on me</Original>
+            <English>Order: regroup on me</English>
+        </Key>
+        <Key ID="STR_A3CN_SUPPLY">
+            <Original>Supply crate delivered</Original>
+            <English>Supply crate delivered</English>
+        </Key>
+        <Key ID="STR_A3CN_BUILD">
+            <Original>Build fortification</Original>
+            <English>Build fortification</English>
+        </Key>
+        <Key ID="STR_A3CN_REPAIR">
+            <Original>Repair vehicle</Original>
+            <English>Repair vehicle</English>
+        </Key>
+        <Key ID="STR_A3CN_REFUEL">
+            <Original>Refuel at nearest station</Original>
+            <English>Refuel at nearest station</English>
+        </Key>
+        <Key ID="STR_A3CN_WEATHER">
+            <Original>Weather: overcast, visibility 2 km</Original>
+            <English>Weather: overcast, visibility 2 km</English>
+        </Key>
+        <Key ID="STR_A3CN_TIME">
+            <Original>Time remaining: %1</Original>
+            <English>Time remaining: %1</English>
+        </Key>
+        <Key ID="STR_A3CN_SCORE">
+            <Original>Score: %1 | Kills: %2</Original>
+            <English>Score: %1 | Kills: %2</English>
+        </Key>
+        <Key ID="STR_A3CN_ROUND_END">
+            <Original>Round over, returning to lobby in %1 seconds</Original>
+            <English>Round over, returning to lobby in %1 seconds</English>
+        </Key>
+        <Key ID="STR_A3CN_WELCOME">
+            <Original>Welcome to the server, %1</Original>
+            <English>Welcome to the server, %1</English>
+        </Key>
+        <Key ID="STR_A3CN_LOADING">
+            <Original>Loading assets, please wait</Original>
+            <English>Loading assets, please wait</English>
+        </Key>
+        <Key ID="STR_A3CN_SAVE">
+            <Original>Progress saved</Original>
+            <English>Progress saved</English>
+        </Key>
+        <Key ID="STR_A3CN_DRONE">
+            <Original>Deploy reconnaissance drone</Original>
+            <English>Deploy reconnaissance drone</English>
+        </Key>
+        <Key ID="STR_A3CN_ARTY">
+            <Original>Artillery strike inbound, take cover</Original>
+            <English>Artillery strike inbound, take cover</English>
+        </Key>
+    </Package>
+</Project>

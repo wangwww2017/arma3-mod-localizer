@@ -1,0 +1,49 @@
+# 虚拟环境（不入库；换机器时跑 setup_env.bat 重建）
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包产物：exe / zip / 中间目录一律不入库
+# tools\build_exe.bat 默认把 exe 输出到「项目文件夹外面」的 A3ModLocalizer-releases\，
+# 仓库里只保留这一个打包脚本，不含任何 exe 或压缩包。
+build/
+dist/
+*.spec
+release/
+*.zip
+
+# 本地开发资料：不随上传项目分发
+# docs/ 是按版本记录的设计笔记；.workbuddy/ 是 WorkBuddy 项目数据（切勿删除）
+docs/
+.workbuddy/
+
+# 排障时的临时备份（修复前的 LF 换行 .bat，已无参考价值）
+tools/_bat_backup/
+
+# 注意：assets/ 与 demo_mod/ 必须入库。
+# README 顶部截图引用 assets/screenshot.png，
+# 快速开始的 run.bat demo_mod 依赖 demo_mod/；忽略它们会让文档变成死链。
+
+# 翻译写回时生成的备份、临时探针脚本
+*.bak
+.bak/
+_tmp_*
+*.log
+
+# 个人配置与凭证
+# 正常运行时不落在项目里（存放在 %APPDATA%\A3ModLocalizer），
+# 但若做过便携版、或用 A3CN_APPDATA 指到项目内，这些绝不能入库。
+config.json
+config.local.json
+*.secret.json
+.env
+.env.*
+cache.json
+glossary.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
